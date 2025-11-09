@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio - Ruben Muflih Hafizhan (Tailwind)</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    .profile-img {
+      width: 200px;
+      height: 200px;
+      object-fit: cover;
+      border: 3px solid #3b82f6; 
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    }
+
+    .project-img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+  <div class="container mx-auto p-4 md:p-8">
+
+    <section class="mb-12">
+      <div class="md:flex md:space-x-6 items-center">
+        <div class="md:w-1/3 text-center mb-6 md:mb-0">
+          <img src="profile.jpg" alt="Foto Profil Ruben" class="profile-img mx-auto">
+        </div>
+
+        <div class="md:w-2/3">
+          <h2 class="text-3xl font-bold text-blue-600">Ruben Muflih Hafizhan</h2>
+          <p class="text-lg mt-3">
+            Saya adalah mahasiswa aktif Universitas Pertamina angkatan 2023 dengan NIM 
+            <span class="font-semibold">105223020</span>. 
+            Saat ini saya tertarik pada bidang <span class="font-semibold text-blue-600">Data Science</span> 
+            dan sedang mendalami <em>pengembangan web</em> sebagai langkah awal 
+            untuk memperluas kemampuan saya dalam dunia teknologi.
+          </p>
+          <p class="text-gray-700 mt-3">
+            Saya gemar mempelajari hal baru yang berkaitan dengan data, algoritma, serta desain antarmuka. 
+            Portofolio berikut berisi beberapa proyek sederhana yang saya kerjakan sebagai latihan 
+            dan pengembangan diri selama perkuliahan.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="mb-12">
+      <h3 class="text-center text-2xl font-bold text-blue-600 mb-6">Galeri Proyek</h3>
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+
+        <div class="bg-white rounded-lg shadow-md overflow-hidden">
+          <img src="project.webp" alt="Proyek 1" class="project-img">
+          <div class="p-4">
+            <h5 class="text-lg font-semibold text-gray-800 mb-2">Analisis Data Penjualan</h5>
+            <p class="text-gray-600 text-sm">
+              Proyek kecil menganalisis data penjualan bulanan menggunakan Python dan Pandas 
+              untuk melihat tren penjualan produk.
+            </p>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-lg shadow-md overflow-hidden">
+          <img src="project.webp" alt="Proyek 2" class="project-img">
+          <div class="p-4">
+            <h5 class="text-lg font-semibold text-gray-800 mb-2">Website Kafe Sederhana</h5>
+            <p class="text-gray-600 text-sm">
+              Latihan membuat website statis untuk kafe menggunakan HTML, CSS, 
+              dan sedikit JavaScript dengan tampilan responsif.
+            </p>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-lg shadow-md overflow-hidden">
+          <img src="project.webp" alt="Proyek 3" class="project-img">
+          <div class="p-4">
+            <h5 class="text-lg font-semibold text-gray-800 mb-2">Dashboard Akademik</h5>
+            <p class="text-gray-600 text-sm">
+              Mockup dashboard untuk menampilkan nilai dan progres mahasiswa menggunakan grid Tailwind.
+            </p>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-lg shadow-md overflow-hidden">
+          <img src="project.webp" alt="Proyek 4" class="project-img">
+          <div class="p-4">
+            <h5 class="text-lg font-semibold text-gray-800 mb-2">Kalkulator Sederhana</h5>
+            <p class="text-gray-600 text-sm">
+              Implementasi logika dasar JavaScript untuk membuat kalkulator web dengan tampilan simpel.
+            </p>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-lg shadow-md overflow-hidden">
+          <img src="project.webp" alt="Proyek 5" class="project-img">
+          <div class="p-4">
+            <h5 class="text-lg font-semibold text-gray-800 mb-2">Visualisasi Data Penduduk</h5>
+            <p class="text-gray-600 text-sm">
+              Menampilkan grafik pertumbuhan penduduk menggunakan Chart.js dan data dummy JSON.
+            </p>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-lg shadow-md overflow-hidden">
+          <img src="project.webp" alt="Proyek 6" class="project-img">
+          <div class="p-4">
+            <h5 class="text-lg font-semibold text-gray-800 mb-2">Form Reservasi Restoran</h5>
+            <p class="text-gray-600 text-sm">
+              Latihan membuat form reservasi dengan validasi dasar menggunakan Tailwind utilities.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="mb-12">
+      <h3 class="text-center text-2xl font-bold text-blue-600 mb-6">Kontak Saya</h3>
+      <div class="max-w-xl mx-auto bg-white shadow-md rounded-lg p-6">
+        <form>
+          <div class="mb-4">
+            <label for="nama" class="block text-gray-700 text-sm font-bold mb-2">Nama</label>
+            <input id="nama" type="text" placeholder="Masukkan nama Anda"
+              class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight 
+              focus:outline-none focus:ring-2 focus:ring-blue-400">
+          </div>
+
+          <div class="mb-4">
+            <label for="email" class="block text-gray-700 text-sm font-bold mb-2">Email</label>
+            <input id="email" type="email" placeholder="nama@email.com"
+              class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight 
+              focus:outline-none focus:ring-2 focus:ring-blue-400">
+          </div>
+
+          <div class="mb-4">
+            <label for="pesan" class="block text-gray-700 text-sm font-bold mb-2">Pesan</label>
+            <textarea id="pesan" rows="4" placeholder="Tulis pesan Anda di sini..."
+              class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight 
+              focus:outline-none focus:ring-2 focus:ring-blue-400"></textarea>
+          </div>
+
+          <button type="submit" 
+            class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded 
+            focus:outline-none focus:ring-2 focus:ring-blue-400">
+            Kirim
+          </button>
+        </form>
+      </div>
+    </section>
+
+  </div>
+</body>
+</html>

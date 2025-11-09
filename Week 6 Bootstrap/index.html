@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio - Ruben Muflih Hafizhan</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    .profile-card {
+      border: none;
+      background: transparent;
+    }
+
+    .profile-img {
+      width: 220px;          
+      height: 220px;
+      object-fit: cover;     
+      border-radius: 15px;   
+      border: 3px solid #0d6efd; 
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    }
+  </style>
+</head>
+<body>
+  <div class="container my-5">
+
+    <section class="mb-5">
+      <div class="row align-items-center">
+        <div class="col-12 col-md-4 mb-4 mb-md-0 text-center">
+          <div class="card profile-card">
+            <img src="profile.jpg" class="profile-img" alt="Foto Profil Ruben">
+          </div>
+        </div>
+
+        <div class="col-12 col-md-8">
+          <h2 class="text-primary fw-bold">Ruben Muflih Hafizhan</h2>
+          <p class="lead mt-3">
+            Saya adalah mahasiswa aktif Universitas Pertamina angkatan 2023 dengan NIM <strong>105223020</strong>.
+            Saat ini saya tertarik pada bidang <strong>Data Science</strong> dan sedang mendalami 
+            <em>pengembangan web</em> sebagai langkah awal untuk memperluas kemampuan saya dalam dunia teknologi.
+          </p>
+          <p>
+            Saya gemar mempelajari hal baru yang berkaitan dengan data, algoritma, serta desain antarmuka. 
+            Portofolio berikut berisi beberapa proyek sederhana yang saya kerjakan sebagai latihan dan pengembangan diri 
+            selama perkuliahan.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="mb-5">
+      <h3 class="text-center text-primary fw-bold mb-4">Galeri Proyek</h3>
+      <div class="row">
+        <div class="col-12 col-sm-6 col-md-4 mb-4">
+          <div class="card h-100">
+            <img src="project.webp" class="card-img-top" alt="Proyek 1">
+            <div class="card-body">
+              <h5 class="card-title">Analisis Data Penjualan</h5>
+              <p class="card-text">Proyek kecil menganalisis data penjualan bulanan menggunakan Python dan Pandas untuk melihat tren penjualan produk.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-md-4 mb-4">
+          <div class="card h-100">
+            <img src="project.webp" class="card-img-top" alt="Proyek 2">
+            <div class="card-body">
+              <h5 class="card-title">Website Kafe Sederhana</h5>
+              <p class="card-text">Latihan membuat website statis untuk kafe menggunakan HTML, CSS, dan sedikit JavaScript dengan tampilan responsif.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-md-4 mb-4">
+          <div class="card h-100">
+            <img src="project.webp" class="card-img-top" alt="Proyek 3">
+            <div class="card-body">
+              <h5 class="card-title">Dashboard Akademik</h5>
+              <p class="card-text">Membuat mockup dashboard untuk menampilkan nilai dan progres mahasiswa menggunakan Bootstrap grid dan card.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-md-4 mb-4">
+          <div class="card h-100">
+            <img src="project.webp" class="card-img-top" alt="Proyek 4">
+            <div class="card-body">
+              <h5 class="card-title">Kalkulator Sederhana</h5>
+              <p class="card-text">Implementasi logika dasar JavaScript untuk membuat kalkulator berbasis web dengan tampilan simpel.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-md-4 mb-4">
+          <div class="card h-100">
+            <img src="project.webp" class="card-img-top" alt="Proyek 5">
+            <div class="card-body">
+              <h5 class="card-title">Visualisasi Data Penduduk</h5>
+              <p class="card-text">Menampilkan grafik pertumbuhan penduduk menggunakan Chart.js dan data dummy dari file JSON.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-md-4 mb-4">
+          <div class="card h-100">
+            <img src="project.webp" class="card-img-top" alt="Proyek 6">
+            <div class="card-body">
+              <h5 class="card-title">Form Reservasi Restoran</h5>
+              <p class="card-text">Latihan membuat form reservasi menggunakan komponen form Bootstrap dengan validasi input dasar.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h3 class="text-center text-primary fw-bold mb-4">Kontak Saya</h3>
+      <div class="row justify-content-center">
+        <div class="col-12 col-md-8">
+          <form>
+            <div class="mb-3">
+              <label for="nama" class="form-label">Nama</label>
+              <input type="text" class="form-control" id="nama" placeholder="Masukkan nama Anda">
+            </div>
+
+            <div class="mb-3">
+              <label for="email" class="form-label">Email</label>
+              <input type="email" class="form-control" id="email" placeholder="nama@email.com">
+            </div>
+
+            <div class="mb-3">
+              <label for="pesan" class="form-label">Pesan</label>
+              <textarea class="form-control" id="pesan" rows="4" placeholder="Tulis pesan Anda di sini..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Kirim</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
